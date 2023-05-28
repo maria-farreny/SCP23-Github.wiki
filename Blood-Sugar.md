@@ -4,7 +4,7 @@ You can record your sugar level and it saves the value date and time. Also, you 
 
 Moreover, in this page you can also track the remaining insulin doses: rapid and long-acting. You can control how much insulin you are needing per day and see how it relates to the values of blood sugar you are obtaining.
 
-**HOW DOES IT WORK?**
+**HOW DOES IT WORK?**  
 The page looks like this:  
 
 ![image](https://github.com/maria-farreny/SCP23-Github/assets/132344318/03b204fd-dd24-401a-a064-e8c237a62818)
