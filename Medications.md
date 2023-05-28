@@ -1,5 +1,3 @@
-# Medications
-
 This page of the app is created for managing daily medications.
 
 The medications are in a checkbox format for tracking your medication intake.
