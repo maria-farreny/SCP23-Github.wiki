@@ -5,3 +5,4 @@ Additionally, most medication, especially diabetes-related medication comes with
 The symptoms are in a checkbox format for tracking the symptoms you have had during that day. You can add them manually or delete them to adapt to it to your needs.
 
 All the symptoms can be downloaded from the patient data page or visualized in the calendar page.
+
